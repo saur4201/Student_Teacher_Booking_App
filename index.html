@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Teacher Booking App</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Student - Teacher Booking App</h1>
+        <p class="tag">Book sessions with teachers quickly (frontend demo)</p>
+      </div>
+    </header>
+
+    <main class="container grid">
+      <section class="panel">
+        <h2>Teachers</h2>
+        <div id="teacherList" class="teacher-list"></div>
+      </section>
+
+      <section class="panel">
+        <h2>New Booking</h2>
+        <form id="bookingForm" class="booking-form">
+          <label>
+            Student name
+            <input type="text" id="studentName" required />
+          </label>
+
+          <label>
+            Choose teacher
+            <select id="teacherSelect" required></select>
+          </label>
+
+          <label>
+            Date
+            <input type="date" id="date" required />
+          </label>
+
+          <label>
+            Time
+            <input type="time" id="time" required />
+          </label>
+
+          <label>
+            Notes (optional)
+            <textarea id="notes" rows="3"></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Book Session</button>
+            <button type="button" id="clearBtn" class="btn">Clear All</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel bookings-panel">
+        <h2>Bookings</h2>
+        <div id="bookings" class="bookings"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">Built with HTML, CSS & JavaScript — demo frontend</div>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
